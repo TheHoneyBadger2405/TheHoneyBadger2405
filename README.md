@@ -24,7 +24,7 @@
     <tr>
       <td><a href="https://github.com/TheHoneyBadger2405/ft_printf">ft_printf</a></td>
       <td>Reimplementation of printf</td>
-      <td>Pending</td>
+      <td>104/100</td>
     </tr>
     <tr>
       <td><a href="https://github.com/TheHoneyBadger2405/get_next_line">get_next_line</a></td>
