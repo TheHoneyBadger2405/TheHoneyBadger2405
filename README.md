@@ -1,5 +1,6 @@
 ## 🚀 42 Lisboa Projects
 
+
 <table>
   <thead>
     <tr>
@@ -30,8 +31,17 @@
       <td>Reading a file descriptor line by line</td>
       <td>Pending</td>
     </tr>
+    <tr>
+      <td colspan="3"><strong>Other</strong></td>
+    </tr>
+    <tr>
+      <td>BSQ</td>
+      <td>Finding the largest possible square on a map while avoiding obstacles</td>
+      <td>Pending</td>
+    </tr>
   </tbody>
 </table>
+
 
 ## 🛠️ Technologies
 
