@@ -42,6 +42,9 @@
   </tbody>
 </table>
 
+🔬 Other Projects
+
+- [Market Behaviour Analysis](https://github.com/TheHoneyBadger2405/trading_strategy_backtesting) – Python project exploring market behaviour and testing trading strategies through simulation.
 
 ## 🛠️ Technologies
 
