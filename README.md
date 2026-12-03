@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Duarte Alcobia
 
-<!--
-**TheHoneyBadger2405/TheHoneyBadger2405** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at 42 Lisboa, interested in software development, data science and game development.
 
-Here are some ideas to get you started:
+## 🚀 42 Lisboa Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Milestone 0**
+
+| Project | Grade |
+|:---|---:|
+| [Libft](https://github.com/USERNAME/libft) | 100/100 |
+
+**Milestone 1**
+
+| Project | Grade |
+|:---|---:|
+| [ft_printf](https://github.com/USERNAME/ft_printf) | Pending |
+| [get_next_line](https://github.com/USERNAME/get_next_line) | Pending |
+
+## 🛠️ Technologies
+
+`C` `Python` `SQL` `R` `C#` `Git` `Linux`
+
+## 📫 Contact
+
+[LinkedIn](YOUR_LINKEDIN_URL) · [Email](YOUR_EMAIL)
