@@ -1,21 +1,37 @@
-# 👋 Duarte Alcobia
-
-Computer Science student at 42 Lisboa, interested in software development, data science and game development.
-
 ## 🚀 42 Lisboa Projects
 
-**Milestone 0**
-
-| Project | Grade |
-|:---|---:|
-| [Libft](https://github.com/USERNAME/libft) | 100/100 |
-
-**Milestone 1**
-
-| Project | Grade |
-|:---|---:|
-| [ft_printf](https://github.com/USERNAME/ft_printf) | Pending |
-| [get_next_line](https://github.com/USERNAME/get_next_line) | Pending |
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Description</th>
+      <th>Grade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="3"><strong>Milestone 0</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/TheHoneyBadger2405/libft">Libft</a></td>
+      <td>Reimplementation of standard C library functions</td>
+      <td>100/100</td>
+    </tr>
+    <tr>
+      <td colspan="3"><strong>Milestone 1</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/TheHoneyBadger2405/ft_printf">ft_printf</a></td>
+      <td>Reimplementation of printf</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/TheHoneyBadger2405/get_next_line">get_next_line</a></td>
+      <td>Reading a file descriptor line by line</td>
+      <td>Pending</td>
+    </tr>
+  </tbody>
+</table>
 
 ## 🛠️ Technologies
 
