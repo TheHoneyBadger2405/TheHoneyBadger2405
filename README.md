@@ -39,4 +39,4 @@
 
 ## 📫 Contact
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [Email](YOUR_EMAIL)
+[LinkedIn](https://www.linkedin.com/in/duarte-alcobia/) · [Email](duarte.alcobia2000@gmail.com)
