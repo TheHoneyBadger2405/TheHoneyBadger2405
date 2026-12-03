@@ -37,7 +37,7 @@
     <tr>
       <td>BSQ</td>
       <td>Finding the largest possible square on a map while avoiding obstacles</td>
-      <td>Pending</td>
+      <td>Not graded</td>
     </tr>
   </tbody>
 </table>
