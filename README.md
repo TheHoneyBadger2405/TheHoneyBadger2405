@@ -35,7 +35,7 @@
       <td colspan="3"><strong>Other</strong></td>
     </tr>
     <tr>
-      <td>BSQ</td>
+      <td><a href="https://github.com/TheHoneyBadger2405/BSQ">BSQ</a></td>
       <td>Finding the largest possible square on a map while avoiding obstacles</td>
       <td>Not graded</td>
     </tr>
