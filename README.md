@@ -32,6 +32,19 @@
       <td>Pending</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/TheHoneyBadger2405/push_swap">push_swap</a></td>
+      <td>Sorting a stack using a limited set of operations</td>
+      <td>100/100</td>
+    </tr>
+    <tr>
+      <td colspan="3"><strong>Milestone 2</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/TheHoneyBadger2405/Python-Modules">Python Modules</a></td>
+      <td>Collection of Python projects covering various programming concepts</td>
+      <td>100/100</td>
+    </tr>
+    <tr>
       <td colspan="3"><strong>Other</strong></td>
     </tr>
     <tr>
